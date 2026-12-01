@@ -74,7 +74,7 @@ same for beaver dams at 0%-1%; 0.46Mm^3, see Table with effective uplifts.
 - Averaged case with (1/9)th and (8/9)th blocks and beavers can be made by extra=None, see circa line 231.
 - Alternatively, averaged case with (1/3)th and (2/3)th blocks and beavers can be made by extra=None, see circa line 231.
 
-For the case $S_1$ wwith an ensemble for AFM+NFM at $(1/9)^{th}$ and $(8/9)^{th}$ with a mean flow reduction of 1%, the code CostEfficacyCodeS1usedtryss.py can be adapated (with relevant values for either one already there but commented out ) to yield the following figure.
+For the case $S_1$ with an ensemble for AFM+NFM at $(1/9)^{th}$ and $(8/9)^{th}$ with a mean flow reduction of 1%, the code CostEfficacyCodeS1usedtryss.py can be adapated (with relevant values for either one already there but commented out ) to yield the following figure.
 <p align="center">
   <img src="costeffisqlS1plus.png" width="800" alt="Description"/>
 </p>
