@@ -1,6 +1,6 @@
 # Story line paper GitHub files
 
-Codes and instructions underpinning the (draft) article "Storylines on floods: climate-change uplift of flood-excess volumes and the cost-efficacy of flood mitigation on the River Aire"[submitted as "Creating story lines on floods: relating climate-change uplift to (extreme) experienced and future flooding events"] by Natasha Pullan and Onno Bokhove (School of Mathematics, Leeds Institute for Fluid Dynamics, Leeds, UK). 
+Codes and instructions underpinning the (draft) article "Storylines on floods: climate-change uplift of flood-excess volumes and the cost-efficacy of flood mitigation on the River Aire"(submitted as "Creating story lines on floods: relating climate-change uplift to (extreme) experienced and future flooding events") by Natasha Pullan and Onno Bokhove (School of Mathematics, Leeds Institute for Fluid Dynamics, Leeds, UK). 
 
 In the folder "Code", you find instructions to run all codes used and reproduce nearly all figures in the manuscript. Codes are run from the directory Code on your machine with directories Code and Data side by side.
 
