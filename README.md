@@ -1,4 +1,4 @@
-# Story line paper GitHub files
+# Storyline paper GitHub files
 
 Codes and instructions underpinning the (draft) article "Storylines on floods: climate-change uplift of flood-excess volumes and the cost-efficacy of flood mitigation on the River Aire"(submitted as "Creating story lines on floods: relating climate-change uplift to (extreme) experienced and future flooding events") by Natasha Pullan and Onno Bokhove (School of Mathematics, Leeds Institute for Fluid Dynamics, Leeds, UK). 
 
